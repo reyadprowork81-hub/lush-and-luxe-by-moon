@@ -7,7 +7,7 @@ const INITIAL_PRODUCTS = [
     brand: 'COSRX',
     category: 'K-Beauty',
     price: 1850,
-    image: '/images/cosrx.jpg',
+    image: '/images/cosrx.jpeg',
     description: 'Hydrating and repairing essence for glowing skin.',
   },
   {
@@ -16,7 +16,7 @@ const INITIAL_PRODUCTS = [
     brand: 'The Ordinary',
     category: 'Skin',
     price: 1250,
-    image: '/images/ordinary.jpg',
+    image: '/images/ordinary.jpeg',
     description: 'Helps control oil and minimize pores.',
   },
   {
@@ -25,7 +25,7 @@ const INITIAL_PRODUCTS = [
     brand: 'Maybelline',
     category: 'Makeup',
     price: 950,
-    image: '/images/maybelline.jpg',
+    image: '/images/maybelline.jpeg',
     description: 'Long-lasting liquid matte lip color.',
   },
   {
@@ -34,7 +34,7 @@ const INITIAL_PRODUCTS = [
     brand: 'Beauty of Joseon',
     category: 'K-Beauty',
     price: 1450,
-    image: '/images/boj.jpg',
+    image: '/images/boj.jpeg',
     description: 'Lightweight rice and probiotics sunscreen.',
   },
   {
@@ -43,7 +43,7 @@ const INITIAL_PRODUCTS = [
     brand: "L'Oreal",
     category: 'Hair',
     price: 1150,
-    image: '/images/loreal.jpg',
+    image: '/images/loreal.jpeg',
     description: 'Nourishing serum for silky smooth hair.',
   },
   {
@@ -52,7 +52,7 @@ const INITIAL_PRODUCTS = [
     brand: 'CeraVe',
     category: 'Skin',
     price: 1950,
-    image: '/images/cerave.jpg',
+    image: '/images/cerave.jpeg',
     description: 'Gentle cleanser for normal to oily skin.',
   },
   {
@@ -61,7 +61,7 @@ const INITIAL_PRODUCTS = [
     brand: 'MAC',
     category: 'Makeup',
     price: 2650,
-    image: '/images/mac.jpg',
+    image: '/images/mac.jpeg',
     description: 'Iconic rich pigment matte lipstick.',
   },
   {
@@ -70,7 +70,7 @@ const INITIAL_PRODUCTS = [
     brand: 'SOME BY MI',
     category: 'Skin',
     price: 1650,
-    image: '/images/somebymi.jpg',
+    image: '/images/somebymi.jpeg',
     description: 'AHA BHA PHA exfoliating toner.',
   },
 ];
